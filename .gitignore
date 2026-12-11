@@ -1,0 +1,805 @@
+.pio
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+# Ignore all files in the node_modules directory
+node_modules/
+
+# Ignore all files in the .venv directory
+.venv/
+
+# Ignore all files in the venv directory
+venv/
+
+# Ignore all files in the .env file
+.env
+
+# Ignore all files in the .DS_Store file
+.DS_Store
+
+# Ignore all files in the __pycache__ directory
+__pycache__/
+
+# Ignore all files in the build directory
+build/
+
+# Ignore all files in the dist directory
+dist/
+
+# Ignore all files in the *.log files
+*.log
+
+# Ignore all files in the *.tmp files
+*.tmp
+
+# Ignore all files in the *.swp files
+*.swp
+
+# Ignore all files in the *.swn files
+*.swn
+
+# Ignore all files in the *.swo files
+*.swo
+
+# Ignore all files in the *.lock files
+*.lock
+
+# Ignore all files in the *.out files
+*.out
+
+# Ignore all files in the *.class files
+*.class
+
+# Ignore all files in the *.jar files
+*.jar
+
+# Ignore all files in the *.war files
+*.war
+
+# Ignore all files in the *.ear files
+*.ear
+
+# Ignore all files in the *.war files
+*.war
+
+# Ignore all files in the *.ear files
+*.ear
+
+# Ignore all files in the *.sar files
+*.sar
+
+# Ignore all files in the *.rar files
+*.rar
+
+# Ignore all files in the *.zip files
+*.zip
+
+# Ignore all files in the *.gz files
+*.gz
+
+# Ignore all files in the *.bz2 files
+*.bz2
+
+# Ignore all files in the *.xz files
+*.xz
+
+# Ignore all files in the *.7z files
+*.7z
+
+# Ignore all files in the *.dmg files
+*.dmg
+
+# Ignore all files in the *.iso files
+*.iso
+
+# Ignore all files in the *.img files
+*.img
+
+# Ignore all files in the *.vdi files
+*.vdi
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vmx
+
+# Ignore all files in the *.vmsd files
+*.vmsd
+
+# Ignore all files in the *.vmdk files
+*.vmdk
+
+# Ignore all files in the *.vbox files
+*.vbox
+
+# Ignore all files in the *.ova files
+*.ova
+
+# Ignore all files in the *.ovf files
+*.ovf
+
+# Ignore all files in the *.qcow2 files
+*.qcow2
+
+# Ignore all files in the *.vhd files
+*.vhd
+
+# Ignore all files in the *.vhdx files
+*.vhdx
+
+# Ignore all files in the *.vmx files
+*.vm
