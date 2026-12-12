@@ -104,6 +104,12 @@ void setup() {
   Serial.begin(9600);
 #endif
 
+#if (MCU_TYPE == 2)
+  // индикатор рабочего режима: бортовой светодиод Blue Pill (PC13)
+  pinMode(PC13, OUTPUT);
+  digitalWrite(PC13, HIGH);    // LED выключен (активный низкий уровень)
+#endif
+
 #if (MCU_TYPE == 1)
   WiFi.setSleepMode(WIFI_NONE_SLEEP);
 #endif
@@ -128,7 +134,25 @@ void setup() {
   randomSeed(analogRead(0) + analogRead(1));    // пинаем генератор случайных чисел
 }
 
+#if (MCU_TYPE == 2)
+// индикатор рабочего режима: PC13 мигает 1 с вкл / 1 с выкл,
+// чтобы видеть, что прошивка запустилась, даже без подключённой ленты
+void ledIndicatorRoutine() {
+  static uint32_t blinkTimer = 0;
+  static bool ledState = false;
+  if (millis() - blinkTimer >= 1000) {
+    blinkTimer = millis();
+    ledState = !ledState;
+    // PC13 на Blue Pill активный по низкому уровню
+    digitalWrite(PC13, ledState ? LOW : HIGH);
+  }
+}
+#endif
+
 void loop() {
+#if (MCU_TYPE == 2)
+  ledIndicatorRoutine();   // мигание бортовым светодиодом
+#endif
   customRoutine();
   bluetoothRoutine();
 }
