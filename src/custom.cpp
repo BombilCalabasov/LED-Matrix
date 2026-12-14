@@ -63,66 +63,77 @@
 //  break;
 
 // не забудьте указать количество режимов для корректного переключения с последнего на первый
-#define MODES_AMOUNT 28   // количество кастомных режимов (которые переключаются сами или кнопкой)
+#define MODES_AMOUNT 26   // количество кастомных режимов (которые переключаются сами или кнопкой)
 
 void customModes() {
   switch (thisMode) {
-
     case 0: fillString("РОССИЯ, ВПЕРЁД!", CRGB::Red);
       break;
-    case 1: fillString("С НАСТУПАЮЩИМ 2024 ГОДОМ!", 1);
+    case 1: fillString(runningText, 1);
       break;
-    //case 2: fillString("RGB LED", 2);
-      //break;
-    case 3: madnessNoise();
+    case 2: madnessNoise();
       break;
-    case 4: cloudNoise();
+    case 3: cloudNoise();
+      break;
+    case 4: fillString(runningText1, 1);
       break;
     case 5: lavaNoise();
       break;
     case 6: plasmaNoise();
       break;
-    case 7: rainbowNoise();
+    case 7: fillString(runningText, 1);
       break;
-    case 8: rainbowStripeNoise();
+    case 8: rainbowNoise();
       break;
-    case 9: zebraNoise();
+    case 9: rainbowStripeNoise();
       break;
-    case 10: forestNoise();
+    case 10: zebraNoise();
       break;
-    case 11: oceanNoise();
+    case 11: fillString(runningText2, 1);
       break;
-    case 12: snowRoutine();
+    case 12: forestNoise();
       break;
-    case 13: sparklesRoutine();
+    case 13: oceanNoise();
       break;
-    case 14: matrixRoutine();
+    case 14: snowRoutine();
       break;
-    case 15: starfallRoutine();
+    case 15: fillString(runningText, 1);
       break;
-    case 16: ballRoutine();
+    case 16: sparklesRoutine();
       break;
-    case 17: ballsRoutine();
+    case 17: matrixRoutine();
       break;
-    case 18: rainbowRoutine();
+    case 18: starfallRoutine();
       break;
-    case 19: rainbowDiagonalRoutine();
+    case 19: fillString(runningText2, 1);
       break;
-    case 20: fireRoutine();
+    case 20: ballRoutine();
       break;
-    case 21: snakeRoutine();
+    case 21: ballsRoutine();
       break;
-    case 22: tetrisRoutine();
+    case 22: rainbowRoutine();
       break;
-    case 23: mazeRoutine();
+    case 23: rainbowDiagonalRoutine();
       break;
-    case 24: runnerRoutine();
+    case 24: fillString(runningText, 1);
       break;
-    case 25: flappyRoutine();
+    case 25: fireRoutine();
       break;
-    case 26: arkanoidRoutine();
+    // case 20: snakeRoutine();
+      // break;
+    //case 21: tetrisRoutine();
+      //break;
+    // case 22: mazeRoutine();
+      // break;
+    // case 23: runnerRoutine();
+      // break;
+    // case 24: flappyRoutine();
+      // break;
+    // case 25: arkanoidRoutine();
+      // break;
+    default:
       break;
-    //case 27: clockRoutine();
+      //case 27: clockRoutine();
       //break;
 
 

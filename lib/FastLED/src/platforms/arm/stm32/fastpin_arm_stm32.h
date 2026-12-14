@@ -218,7 +218,58 @@ _FL_DEFPIN(4, 15, C);
 
 #define HAS_HARDWARE_PIN_SUPPORT
 
-#elif defined(ARDUINO_GENERIC_F103C8TX) || defined(ARDUINO_BLUEPILL_F103C8) // stm32duino generic STM32F103C8TX / BluePill
+#elif defined(ARDUINO_BLUEPILL_F103C8) || defined(ARDUINO_BLUEPILL_F103CB) || \
+    defined(ARDUINO_BLACKPILL_F103C8) || defined(ARDUINO_BLACKPILL_F103CB)
+// stm32duino variant "PILL_F103Cx" (Blue/Black Pill).
+// Номера выводов должны совпадать с variant_PILL_F103Cx.h/.cpp, иначе pinMode(PIN)
+// в Arduino-ядре настраивает один пин, а регистры GPIO в FastLED переключают другой.
+#define MAX_PIN 34
+
+// Left side (USB connector on the top, MCU side)
+_FL_DEFPIN(0, 9, B);	// PB9  - PB9
+_FL_DEFPIN(1, 8, B);	// PB8
+_FL_DEFPIN(2, 7, B);	// PB7
+_FL_DEFPIN(3, 6, B);	// PB6
+_FL_DEFPIN(4, 5, B);	// PB5
+_FL_DEFPIN(5, 4, B);	// PB4
+_FL_DEFPIN(6, 3, B);	// PB3
+_FL_DEFPIN(7, 15, A);	// PA15
+_FL_DEFPIN(8, 12, A);	// PA12 - USB DP
+_FL_DEFPIN(9, 11, A);	// PA11 - USB DM
+_FL_DEFPIN(10, 10, A);	// PA10
+_FL_DEFPIN(11, 9, A);	// PA9
+_FL_DEFPIN(12, 8, A);	// PA8
+_FL_DEFPIN(13, 15, B);	// PB15
+_FL_DEFPIN(14, 14, B);	// PB14
+_FL_DEFPIN(15, 13, B);	// PB13
+_FL_DEFPIN(16, 12, B);	// PB12 - LED Blackpill
+// Right side
+_FL_DEFPIN(17, 13, C);	// PC13 - LED Bluepill
+_FL_DEFPIN(18, 14, C);	// PC14
+_FL_DEFPIN(19, 15, C);	// PC15
+_FL_DEFPIN(20, 0, A);	// PA0  - PA7 / A0..A7
+_FL_DEFPIN(21, 1, A);
+_FL_DEFPIN(22, 2, A);
+_FL_DEFPIN(23, 3, A);
+_FL_DEFPIN(24, 4, A);
+_FL_DEFPIN(25, 5, A);
+_FL_DEFPIN(26, 6, A);
+_FL_DEFPIN(27, 7, A);
+_FL_DEFPIN(28, 0, B);	// PB0  - A8
+_FL_DEFPIN(29, 1, B);	// PB1  - A9
+_FL_DEFPIN(30, 10, B);	// PB10
+_FL_DEFPIN(31, 11, B);	// PB11
+_FL_DEFPIN(32, 2, B);	// PB2  - BOOT1
+_FL_DEFPIN(33, 13, A);	// PA13 - SWDIO
+_FL_DEFPIN(34, 14, A);	// PA14 - SWCLK
+
+// SPI2 MOSI / SCK
+#define SPI_DATA PB15
+#define SPI_CLOCK PB13
+
+#define HAS_HARDWARE_PIN_SUPPORT
+
+#elif defined(ARDUINO_GENERIC_F103C8TX) // stm32duino generic STM32F103C8TX
 #define MAX_PIN 36
 
 // PA0-PA15

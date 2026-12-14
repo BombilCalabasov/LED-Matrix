@@ -44,18 +44,31 @@ extern int AUTOPLAY_PERIOD;     // время между авто сменой �
 // Это нужно сделать вручную во вкладке custom, удалив ненужные функции
 
 #define USE_BUTTONS 1         // использовать физические кнопки управления играми (0 нет, 1 да)
-#define BT_MODE 1             // использовать блютус (0 нет, 1 да)
+#define BT_MODE 0             // использовать блютус (0 нет, 1 да)
 #define USE_NOISE_EFFECTS 1   // крутые полноэкранные эффекты (0 нет, 1 да) СИЛЬНО ЖРУТ ПАМЯТЬ!!!11
 #define USE_FONTS 1           // использовать буквы (бегущая строка) (0 нет, 1 да)
 #define USE_CLOCK 0           // использовать часы (0 нет, 1 да)
+#define TEST_BLINK 1          // Моргание светодиодиком на плате
+
+// Порт, к которому подключён bluetooth-модуль (HC-05).
+// В platformio.ini включён USB CDC (-D PIO_FRAMEWORK_ARDUINO_ENABLE_CDC и -D USBCON),
+// поэтому имя Serial в этом ядре указывает на USB-виртуальный COM-порт (SerialUSB),
+// а не на аппаратный USART1. Модуль же подключён к PA9/PA10 - это Serial1.
+// В Arduino IDE был выбран режим "U(S)ART support: Enabled (generic Serial)",
+// там Serial означал именно USART1, поэтому bluetooth и работал.
+#if (MCU_TYPE == 2)
+#define BT_SERIAL Serial1
+#else
+#define BT_SERIAL Serial
+#endif
 
 // игры
-#define USE_SNAKE 1           // игра змейка (0 нет, 1 да)
-#define USE_TETRIS 1          // игра тетрис (0 нет, 1 да)
-#define USE_MAZE 1            // игра лабиринт (0 нет, 1 да)
-#define USE_RUNNER 1          // игра бегалка-прыгалка (0 нет, 1 да)
-#define USE_FLAPPY 1          // игра flappy bird
-#define USE_ARKAN 1           // игра арканоид
+#define USE_SNAKE 0           // игра змейка (0 нет, 1 да)
+#define USE_TETRIS 0          // игра тетрис (0 нет, 1 да)
+#define USE_MAZE 0            // игра лабиринт (0 нет, 1 да)
+#define USE_RUNNER 0          // игра бегалка-прыгалка (0 нет, 1 да)
+#define USE_FLAPPY 0          // игра flappy bird
+#define USE_ARKAN 0           // игра арканоид
 
 // ****************** ПИНЫ ПОДКЛЮЧЕНИЯ *******************
 // Arduino (Nano, Mega)
@@ -120,6 +133,36 @@ extern int AUTOPLAY_PERIOD;     // время между авто сменой �
 #include <ESP8266WiFi.h>
 #endif
 
+// ****************** ТАЙМИНГИ ЛЕНТЫ WS2812 (STM32) ******************
+// ВАЖНО: ничего настраивать не нужно, используется штатный WS2812 из FastLED.
+//
+// Рабочая конфигурация для этой платы - ровно та, что была в Arduino IDE:
+// контроллер WS2812 (chipsets.h) с номиналами C_NS(250), C_NS(625), C_NS(375),
+// что на 72 МГц даёт T1=18, T2=45, T3=27 циклов. Библиотека FastLED-stm32patch,
+// на которой лента работала, содержит те же самые числа, поэтому штатный WS2812
+// воспроизводит проверенное поведение один в один.
+//
+// Драйвер clockless_arm_stm32.h сам вычитает ADJ=20 из периода и T1+T2, поэтому
+// фактические длительности получаются короче номиналов:
+//   T0H = T1-ADJ/2 = 8 циклов  (~110 нс)
+//   T1H = T1+T2-ADJ = 43 цикла (~600 нс)
+//   период = T1+T2+T3-ADJ = 70 циклов (~970 нс)
+// Это НОРМАЛЬНО и проверено на реальной ленте.
+//
+// Не пытайтесь "улучшить" эти числа до паспортных 400/800 нс: у конкретной
+// ленты короткий T0H является рабочим, а увеличение T0H до ~300-400 нс
+// приводит к тому, что нулевые биты читаются как единичные. В результате
+// любой цвет превращается в 0xFFFFFF - лента светится ровным белым.
+
+// ****************** ДИАГНОСТИКА ******************
+// 0 - обычная работа прошивки
+// 1 - самотест ленты: чистые красный / зелёный / синий / выключено
+//     раз в секунду, в обход всей логики эффектов
+// 2 - тот же самотест, но сигнал формирует собственный битбэнг-код
+//     (см. main.cpp), FastLED не используется
+// Режимы 1 и 2 нужны только для отладки ленты, в боевом режиме должен быть 0.
+#define LED_DRIVER_TEST 0
+
 // globals, defined in main.cpp
 extern CRGB leds[NUM_LEDS];
 extern int globalBrightness;
@@ -133,6 +176,8 @@ extern uint32_t autoplayTime;
 extern uint32_t autoplayTimer;
 extern byte breathBrightness;
 extern String runningText;
+extern String runningText1;
+extern String runningText2;
 extern byte globalSpeed;
 extern uint32_t globalColor;
 extern int gameSpeed;

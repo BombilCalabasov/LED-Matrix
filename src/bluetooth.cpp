@@ -248,14 +248,14 @@ void parsing() {
   }
 
   // ****************** ПАРСИНГ *****************
-  if (Serial.available() > 0) {
+  if (BT_SERIAL.available() > 0) {
     char incomingByte;
     if (parseMode == TEXT) {     // если нужно принять строку
-      runningText = Serial.readString();  // принимаем всю
+      runningText = BT_SERIAL.readString();  // принимаем всю
       incomingByte = ending;              // сразу завершаем парс
       parseMode = NORMAL;
     } else {
-      incomingByte = Serial.read();        // обязательно ЧИТАЕМ входящий символ
+      incomingByte = BT_SERIAL.read();        // обязательно ЧИТАЕМ входящий символ
     }
     if (parseStarted) {                         // если приняли начальный символ (парсинг разрешён)
       if (incomingByte != divider && incomingByte != ending) {   // если это не пробел И не конец

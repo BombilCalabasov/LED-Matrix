@@ -5,9 +5,9 @@
 #define MIRR_V 0          // отразить текст по вертикали (0 / 1)
 #define MIRR_H 0          // отразить текст по горизонтали (0 / 1)
 
-#define TEXT_HEIGHT 0     // высота, на которой бежит текст (от низа матрицы)
+#define TEXT_HEIGHT 2     // высота, на которой бежит текст (от низа матрицы)
 #define LET_WIDTH 5       // ширина буквы шрифта
-#define LET_HEIGHT 8      // высота буквы шрифта
+#define LET_HEIGHT 9      // высота буквы шрифта
 #define SPACE 1           // пробел
 
 // --------------------- ДЛЯ РАЗРАБОТЧИКОВ ----------------------
@@ -93,6 +93,7 @@ uint8_t getFont(uint8_t font, uint8_t row) {
   } else if (font >= 96 && font <= 111) {
     return pgm_read_byte(&(fontHEX[font + 47][row]));
   }
+  return 0;  // неизвестный символ. Добавлено для корректной компиляции
 }
 
 #elif (USE_FONTS == 0)
