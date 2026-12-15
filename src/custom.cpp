@@ -2,9 +2,10 @@
 // свой список режимов
 
 // ************************ НАСТРОЙКИ ************************
-#define SMOOTH_CHANGE 1     // плавная смена режимов через чёрный
+#define SMOOTH_CHANGE 0     // плавная смена режимов через чёрный
 #define SHOW_FULL_TEXT 1    // не переключать режим, пока текст не покажется весь
 #define SHOW_TEXT_ONCE 1    // показывать бегущий текст только 1 раз
+#define EFFECT_DURATION 60  // длительность показа обычных эффектов (секунд); бегущего текста не касается
 
 // подключаем внешние файлы с картинками
 #include "bitmap2.h"
@@ -67,7 +68,7 @@
 
 void customModes() {
   switch (thisMode) {
-    case 0: fillString("РОССИЯ, ВПЕРЁД!", CRGB::Red);
+    case 0: fillString("РОССИЯ, ВПЕРЕД!", CRGB::Red);
       break;
     case 1: fillString(runningText, 1);
       break;
@@ -287,7 +288,10 @@ void customRoutine() {
       autoplayTimer = millis();
       nextMode();
     }
-    if (millis() - autoplayTimer > autoplayTime && AUTOPLAY) {    // таймер смены режима
+    // для бегущего текста действует autoplayTime (плюс ожидание fullTextFlag),
+    // для остальных эффектов — фиксированная длительность EFFECT_DURATION
+    uint32_t modeTimeout = (modeCode == 0 && SHOW_FULL_TEXT) ? autoplayTime : (uint32_t)EFFECT_DURATION * 1000;
+    if (millis() - autoplayTimer > modeTimeout && AUTOPLAY) {    // таймер смены режима
       if (modeCode == 0 && SHOW_FULL_TEXT) {    // режим текста
         if (fullTextFlag) {
           fullTextFlag = false;

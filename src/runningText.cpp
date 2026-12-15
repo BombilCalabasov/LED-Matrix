@@ -7,17 +7,19 @@
 
 #define TEXT_HEIGHT 2     // высота, на которой бежит текст (от низа матрицы)
 #define LET_WIDTH 5       // ширина буквы шрифта
-#define LET_HEIGHT 9      // высота буквы шрифта
+#define LET_HEIGHT 7      // высота буквы шрифта
 #define SPACE 1           // пробел
 
-// --------------------- ДЛЯ РАЗРАБОТЧИКОВ ----------------------
 #include "runningText.h"
 
 #if (USE_FONTS == 1)
 
 int offset = WIDTH;
 
-void fillString(String text, uint32_t color) {
+// строка передаётся по константной ссылке: без копирования String
+// на каждом тике (раньше копия создавалась через malloc/free, что
+// фрагментировало кучу и могло приводить к зависанию текста)
+void fillString(const String& text, uint32_t color) {
   if (loadingFlag) {
     offset = WIDTH;   // перемотка в правый край
     loadingFlag = false;    
@@ -97,7 +99,7 @@ uint8_t getFont(uint8_t font, uint8_t row) {
 }
 
 #elif (USE_FONTS == 0)
-void fillString(String text, uint32_t color) {
+void fillString(const String& text, uint32_t color) {
   fullTextFlag = false;
   modeCode = 0;
   return;
